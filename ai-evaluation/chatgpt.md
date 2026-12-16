@@ -21,7 +21,7 @@ Give scores for each category, a total out of 100,
 three strengths and three improvements. Explain any
 information you cannot verify.
 
-## Sample Response
+##  Response
 
 | Category | Score |
 |---|---:|
