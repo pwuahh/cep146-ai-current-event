@@ -23,7 +23,7 @@ Our project explores the February 2026 release of the OpenAI Codex app and how A
 
 ## Presentation
 
-YouTube video: Pending recording.
+YouTube video: https://www.youtube.com/watch?v=ulbOG
 
 ## Discussion Question
 
