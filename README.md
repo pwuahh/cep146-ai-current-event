@@ -36,4 +36,11 @@ If AI agents can complete entire programming tasks, should students still be req
 
 ## AI Evaluation
 
-Pending project completion.
+## AI Evaluations
+
+- [ChatGPT](ai-evaluation/chatgpt.md)
+- [Gemini](ai-evaluation/gemini.md)
+
+## Reflection
+
+- [Group Reflection](reflection.md)
