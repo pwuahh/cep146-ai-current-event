@@ -37,4 +37,3 @@ and teamwork.
 Improvements: Include a practical Codex example, explain
 its limitations further and show more collaboration evidence.
 
-These are illustrative scores, pending actual verification.
