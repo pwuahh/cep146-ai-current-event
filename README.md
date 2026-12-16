@@ -44,3 +44,8 @@ If AI agents can complete entire programming tasks, should students still be req
 ## Reflection
 
 - [Group Reflection](reflection.md)
+
+
+Daniel Lubimov - 077631109
+Marcus Ghods - 139183255
+Trey Pain - 141463257
