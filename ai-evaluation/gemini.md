@@ -36,5 +36,3 @@ and meaningful discussion question.
 
 Improvements: Include a Codex demonstration, an example
 of AI making mistakes and more details on fact-checking.
-
-These are illustrative scores, pending actual verification.
